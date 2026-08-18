@@ -1,0 +1,6 @@
+https://sit.anytimefitness.com/offer/group/join-get-rest-year-free?test_location_id=9993999&disable_captcha=true
+[2026-08-18 12:01:39] [WARN]: MCO Offer submit form chrome missing; remounting via deep-link (9993999)
+location 55128
+[2026-08-18 12:03:59] [WARN]: staff_id not captured from MCO Offer availabilities: staffId not found in /api/bookings/availabilities response
+[2026-08-18 12:04:14] [WARN]: Staff ID not captured from network for [9993999] within 15000ms: Error: Response for [/api/bookings/availabilities] not received within 15000ms.. Fetching via API.
+[2026-08-18 12:04:18] [WARN]: MCO Offer tracking event was NOT triggered during submit: "form_success" (GTM). Continuing — scenario Then step will assert form_success if required.

@@ -1,0 +1,4 @@
+[2026-08-18 11:55:57] [INFO]: Opening Local Offer URL: https://sit.anytimefitness.com/offer/local/join-get-40-offer?location_id=9993999&disable_captcha=true (locale=EN-US, offerKey=join_get_40_offer)
+https://sit.anytimefitness.com/offer/local/join-get-40-offer?location_id=9993999&disable_captcha=true
+[2026-08-18 11:56:03] [INFO]: Local Offer OneTrust banner not present; continuing
+[2026-08-18 11:56:11] [INFO]: Local Offer form submit attempt #1

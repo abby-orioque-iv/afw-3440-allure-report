@@ -1,0 +1,6 @@
+https://sit.anytimefitness.com/events/promo?disable_captcha=true&test_location_id=9993999
+location 55128
+[2026-08-18 11:51:39] [INFO]: Events page form submit attempt #1
+[2026-08-18 11:51:58] [INFO]: Events form_success observed via GTM/GA collect or dataLayer at lead capture
+[2026-08-18 11:51:58] [INFO]: Events lead capture can_book_appointment=true
+[2026-08-18 11:52:13] [WARN]: Events form_success not verified at lead capture: form_success event with form_category=lead not found in dataLayer (lead_capture_id=537545a4-587e-4b2f-9b58-2e84ab9e9aef). form_success entries: []

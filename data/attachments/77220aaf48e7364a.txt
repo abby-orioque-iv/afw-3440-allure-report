@@ -1,0 +1,5 @@
+https://sit.anytimefitness.com/en-sg/events/promo?disable_captcha=true&test_location_id=SG-0053&use_prod_api=true
+location Singapore
+[2026-08-18 12:06:51] [INFO]: Events page form submit attempt #1
+[2026-08-18 12:07:29] [WARN]: Events form_success GTM event was not observed after lead capture (non-blocking for non-US)
+[2026-08-18 12:07:29] [INFO]: Events lead capture can_book_appointment=false

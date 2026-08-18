@@ -1,0 +1,4 @@
+[2026-08-18 12:14:25] [INFO]: Opening Local Offer URL: https://sit.anytimefitness.com/en-sg/offer/local/welcome-pack?location_id=SG-0053&disable_captcha=true (locale=EN-SG, offerKey=welcome_pack)
+https://sit.anytimefitness.com/en-sg/offer/local/welcome-pack?location_id=SG-0053&disable_captcha=true&use_prod_api=true
+[2026-08-18 12:14:32] [INFO]: Local Offer OneTrust banner not present; continuing
+[2026-08-18 12:15:57] [INFO]: Local Offer "welcome_pack" redirected to locations (unavailable for location ID "SG-0053").
